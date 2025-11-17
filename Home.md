@@ -8,11 +8,12 @@ It is commonly used for meetings, interviews, webinars and online classes.
 
 * HD video and audio calls
 
-![video call](https://github.com/Sanjanaa-C/Google-meet/blob/main/Google-meet-video-call.jpg)
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Google-meet-video-call.jpg" width="900">
 
 * Screen sharing
 
-![screen share](url)
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/google-meet-screen-share.png" width="900">
+
 * Chat during the call
 * Works on mobile app and Gmail
 
