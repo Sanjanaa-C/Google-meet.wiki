@@ -10,11 +10,15 @@ It is commonly used for meetings, interviews, webinars and online classes.
 
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/15753.jpg" width="500">
 
+
 * Screen sharing
 
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/google-meet-screen-share.png" width="500">
 
+
 * Chat during the call
+
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Gmeet%20-%20chat.png" width="500">
 
 
 * Works on mobile app and Gmail
