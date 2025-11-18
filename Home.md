@@ -30,8 +30,6 @@ It is commonly used for meetings, interviews, webinars and online classes.
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Gmeet%20-%20chat.png" width="500">
 
 
-* Works on mobile app and Gmail
-
 ### Common Uses Of Google Meet
 
 * Team members use Google Meet to share screen and brainstrom ideas.
