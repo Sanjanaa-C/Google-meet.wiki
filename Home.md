@@ -4,7 +4,7 @@
    1. [Google Meet](#google-meet)
    2. [Common Uses Of Google Meet](#common-uses-of-google-meet)
 
-2. [How To Create Meeting For Later](#how-to-create-meeting-for-later)
+2. [How To Start a Instant Meeting](#how-to-start-a-instant-meeting)
    1. [Prerequisites](#prerequisites)
    2. [Steps to Start a Instant Meeting](#steps-to-start-a-instant-meeting)
    3. [When to Start a Instant Meeting](#when-to-start-a-instant-meeting)
