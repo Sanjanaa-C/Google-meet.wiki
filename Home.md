@@ -20,10 +20,16 @@ It is commonly used for meetings, interviews, webinars and online classes.
 
 # How To Start a Instant Meeting
 
-**Start a Instant Meeting ** feature in Google Meet lets you to create a meeting immediately,
+**Start a Instant Meeting** feature in Google Meet lets you to create a meeting immediately,
 without scheduling in advance. The moment you click it, meeting room opens and you can share the
 meeting link with others to join right away.
 
 ### Steps to Start a Instant Meeting
 
-Ste
+Step 1: Click the **Meeting** option located at the top left corner.
+
+Step 2: Select **New meeting** to view the available options.
+
+Step 3: Choose **Start an instant meeting**.
+
+Step 4: A meeting room will open immediately, and you can share the link with others to join.
