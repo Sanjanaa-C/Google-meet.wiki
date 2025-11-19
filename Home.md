@@ -26,12 +26,18 @@ meeting link with others to join right away.
 
 ### Steps to Start a Instant Meeting
 
-Step 1: Click the **Meeting** option located at the top left corner.
+* Step 1: Click the **Meeting** option located at the top left corner.
 
-<img scr="" width="500px;">
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Step-1.jpg" width="700px">
 
-Step 2: Select **New meeting** to view the available options.
+* Step 2: Select **New meeting** to view the available options.
 
-Step 3: Choose **Start an instant meeting**.
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Step-1.jpg" width="700px">
 
-Step 4: A meeting room will open immediately, and you can share the link with others to join.
+* Step 3: Choose **Start an instant meeting**.
+
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Step-1.jpg" width="700px">
+
+* Step 4: A meeting room will open immediately, and you can share the link with others to join.
+
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Step-1.jpg" width="700px">
