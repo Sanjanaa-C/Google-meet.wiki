@@ -28,6 +28,8 @@ meeting link with others to join right away.
 
 Step 1: Click the **Meeting** option located at the top left corner.
 
+<img scr="" width="500px;">
+
 Step 2: Select **New meeting** to view the available options.
 
 Step 3: Choose **Start an instant meeting**.
