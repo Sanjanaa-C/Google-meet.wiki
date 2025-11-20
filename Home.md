@@ -4,15 +4,20 @@
    1. [Google Meet](#google-meet)
    2. [Common Uses Of Google Meet](#common-uses-of-google-meet)
 
-2. [How To Start a Instant Meeting](#how-to-start-a-instant-meeting)
+2. [How to Create a Meeting For Later](#how-to-create-a-meeting-for-later)
    1. [Prerequisites](#prerequisites)
-   2. [Steps to Start a Instant Meeting](#steps-to-start-a-instant-meeting)
+   2. [Steps to Create a Meeting For Later](#steps-to-start-a-instant-meeting)
+   3. [When to Create a Meeting For Later](#when-to-create-a-meeting-for-later)
+
+3. [How To Start a Instant Meeting](#how-to-start-a-instant-meeting)
+   1. [Prerequisites](#prerequisites)
+   2. [Steps to Start a Instant Meeting](#steps-to-create-a-meeting-for-later)
    3. [When to Start a Instant Meeting](#when-to-start-a-instant-meeting)
 
 # Kickstart Your Google Meet Experience
 ### Google Meet
 
-Google Meet is a Google's video conferencing tool. It helps people to connect through video call and voice calls. 
+Google Meet is a Google's video conferencing tool. It helps people to connect through video call and voice calls.<br>
 It is commonly used for meetings, interviews, webinars and online classes.
 
 ### Common Uses Of Google Meet
@@ -22,6 +27,9 @@ It is commonly used for meetings, interviews, webinars and online classes.
 * Teams discuss projects, updates, deadlines, or conduct daily stand-ups.
 
 # How to Create a Meeting For Later
+
+**Create a meeting for later** in Google Meet is an option that allows you to generate a meeting link in advance <br> without 
+starting the meeting immediately.
 
 ### Prerequisites
 
@@ -45,7 +53,7 @@ It is commonly used for meetings, interviews, webinars and online classes.
 
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Meeting-for-later.jpg" width="700px">
 
-👉🏾 **Step 4**: A meeting link will be generated. Copy the link and use it to join the meeting.
+👉🏾 **Step 4**: A meeting link will be generated. Copy the link and use it to join the meeting.<br>
             You can also share it with anyone who needs to attend.
 
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Copy-Link.jpg" width="700px">
@@ -58,7 +66,7 @@ It is commonly used for meetings, interviews, webinars and online classes.
 
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Join.jpg" width="700px">
 
-### When to Start a Instant Meeting
+### When to Create a Meeting For Later
 
 * You want to schedule a meeting in advance instead of starting it immediately.
 
@@ -69,7 +77,7 @@ It is commonly used for meetings, interviews, webinars and online classes.
 # How to Start a Instant Meeting
 
 **Start a Instant Meeting** feature in Google Meet lets you to create a meeting immediately,
-without scheduling in advance. The moment you click it, meeting room opens and you can share the
+without scheduling in advance.<br> The moment you click it, meeting room opens and you can share the
 meeting link with others to join right away.
 
 ### Prerequisites
