@@ -21,7 +21,30 @@ It is commonly used for meetings, interviews, webinars and online classes.
 * Companies uses to conduct interviews with candidates.
 * Teams discuss projects, updates, deadlines, or conduct daily stand-ups.
 
-# How To Start a Instant Meeting
+# How to Create a Meeting For Later
+
+### Steps to Create a Meeting For Later
+
+👉🏾 Step 1: Click the **Meeting** option located at the top left corner.
+
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Step-1.jpg" width="700px">
+
+👉🏾 Step 2: Select **New meeting** to view the available options.
+
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Step-2.jpg" width="700px">
+
+👉🏾 Step 3: Choose Create a meeting for later.
+
+
+👉🏾 Step 4: A meeting link will be generated. Copy the link and use it to join the meeting.
+            You can also share it with anyone who needs to attend.
+
+
+👉🏾 Step 5: Paste the meeting link in the provided field.
+👉🏾 Step 6: Click Join to enter the meeting room.
+
+
+# How to Start a Instant Meeting
 
 **Start a Instant Meeting** feature in Google Meet lets you to create a meeting immediately,
 without scheduling in advance. The moment you click it, meeting room opens and you can share the
@@ -59,4 +82,7 @@ meeting link with others to join right away.
 * For quick discussions or urgent conversations.
 
 * When you want to share a link and have others join right away.
+
+
+
 
