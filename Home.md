@@ -23,26 +23,48 @@ It is commonly used for meetings, interviews, webinars and online classes.
 
 # How to Create a Meeting For Later
 
+### Prerequisites
+
+☑️ You need to have an active Google account.
+
+☑️ Sign in using your Google account to access Google Meet.
+
+☑️ Make sure you have a stable internet connection.
+
 ### Steps to Create a Meeting For Later
 
-👉🏾 Step 1: Click the **Meeting** option located at the top left corner.
+👉🏾 **Step 1**: Click the **Meeting** option located at the top left corner.
 
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Step-1.jpg" width="700px">
 
-👉🏾 Step 2: Select **New meeting** to view the available options.
+👉🏾 **Step 2**: Select **New meeting** to view the available options.
 
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Step-2.jpg" width="700px">
 
-👉🏾 Step 3: Choose Create a meeting for later.
+👉🏾 **Step 3**: Choose Create a meeting for later.
 
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Meeting-for-later.jpg" width="700px">
 
-👉🏾 Step 4: A meeting link will be generated. Copy the link and use it to join the meeting.
+👉🏾 **Step 4**: A meeting link will be generated. Copy the link and use it to join the meeting.
             You can also share it with anyone who needs to attend.
 
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Copy-Link.jpg" width="700px">
 
-👉🏾 Step 5: Paste the meeting link in the provided field.
-👉🏾 Step 6: Click Join to enter the meeting room.
+👉🏾 **Step 5**: Paste the meeting link in the provided field.
 
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Paste-Link.jpg" width="700px">
+
+👉🏾 **Step 6**: Click Join to enter the meeting room.
+
+<img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Join.jpg" width="700px">
+
+### When to Start a Instant Meeting
+
+* You want to schedule a meeting in advance instead of starting it immediately.
+
+* You need to share the meeting link early so participants can join at the planned time.
+
+* You’re organizing a session where attendees must be informed beforehand
 
 # How to Start a Instant Meeting
 
@@ -59,19 +81,19 @@ meeting link with others to join right away.
 
 ### Steps to Start a Instant Meeting
 
-👉🏾 Step 1: Click the **Meeting** option located at the top left corner.
+👉🏾 **Step 1**: Click the **Meeting** option located at the top left corner.
 
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Step-1.jpg" width="700px">
 
-👉🏾 Step 2: Select **New meeting** to view the available options.
+👉🏾 **Step 2**: Select **New meeting** to view the available options.
 
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Step-2.jpg" width="700px">
 
-👉🏾 Step 3: Choose **Start an instant meeting**.
+👉🏾 **Step 3**: Choose **Start an instant meeting**.
 
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Step-3.jpg" width="700px">
 
-👉🏾 Step 4: A meeting room will open immediately, and you can share the link with others to join.
+👉🏾 **Step 4**: A meeting room will open immediately, and you can share the link with others to join.
 
 <img src="https://github.com/Sanjanaa-C/Google-meet/blob/main/Copy-Link.jpg" width="700px">
 
