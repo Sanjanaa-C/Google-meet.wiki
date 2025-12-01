@@ -1,3 +1,9 @@
+# Table of Content
+
+1. [How to Schedule Meeting in Google Calendar](#how-to-schedule-meeting-in-google-calendar)
+   1. [Prerequisites](#prerequisites)
+   2. [Steps to Schedule meeting in Google Calendar](#steps-to-schedule-meeting-in-google-calendar)
+
 # How to Schedule Meeting in Google Calendar
 **Schedule Meeting in Google Calendar** helps to plan a event where you set a specific date, time, and <br> details for your meeting.
 
